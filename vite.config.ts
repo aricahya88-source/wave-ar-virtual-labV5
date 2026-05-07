@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/wave-ar-virtual-labV3/",
+  base: "/wave-ar-virtual-labV5/",
   server: {
     host: "0.0.0.0",
     port: 5173
